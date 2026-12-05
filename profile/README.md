@@ -2,11 +2,11 @@
 
 Welcome to **Pilcrowgames**!
 
-Pilcrow games is a website to play indie games!
+Pilcrow games is a website to play indie games.
 
 # ❓ What is Pilcrowgames for
 
-Pilcrowgames is a place to have a bunch of indie games all in one place
+Pilcrowgames is a place to have a bunch of indie games all in one place.
 
 # 🌐 Website
 
